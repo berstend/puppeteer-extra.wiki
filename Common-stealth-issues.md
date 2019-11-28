@@ -14,4 +14,7 @@ const browser = await puppeteer.launch({ defaultViewport: null })
 Reason:
 > Puppeteer emulates viewport by default, so window resizing doesn't affect viewport.
 
+Also:
+> I've managed to solve this issue by adding the '--window-size=1920,1080' argument to puppeteer.launch.
+
 Issue: [#3688](https://github.com/puppeteer/puppeteer/issues/3688)
