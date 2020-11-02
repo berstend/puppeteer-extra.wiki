@@ -24,6 +24,8 @@ Although (for obvious reasons, given his position) he can't describe most curren
 
 ## 👨‍🔧 Setting up your environment
 
+Ok, enough talk, let's get started...
+
 First up you'll need to install Node:
 - [With Node Version Manager (NVM)](https://itnext.io/nvm-the-easiest-way-to-switch-node-js-environments-on-your-machine-in-a-flash-17babb7d5f1b)
 - [With Direct Installation](https://nodejs.org/en/download/)
