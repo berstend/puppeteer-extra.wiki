@@ -6,7 +6,7 @@ Although learning a new language can be intimidating for a new developer, try no
 #### Tip
 > Whenever it gets hard, think about this; when you're reflecting on your life 30 years from now, would you have preferred to have learned an incredibly valuable skill, or used that time playing video games / binge watching tv?
 
-<img src="https://media.giphy.com/media/ZIqbJ5Tbm6N0I/giphy.gif" width="400" />
+<img src="https://media.giphy.com/media/ZIqbJ5Tbm6N0I/giphy.gif" height="200" />
 
 
 ## 🎭 Why Puppeteer / Playwright? (or "Why Selenium Won't Work")
@@ -15,7 +15,7 @@ Many new developers to Puppeteer come from a Python/Selenium background. Unfortu
 ## 🕵‍♂ Why am I being detected?
 This is a much longer topic than can be adequately described here, but one blog that provides very well-articulated descriptions of just how easy it is to detect un-hardened automation tools is Antoine Vastel's blog which can be found here: https://antoinevastel.com
 
-<img src="https://media.giphy.com/media/2mG3TDbUTFY5UznyjS/giphy.gif" width="400" />
+<img src="https://media.giphy.com/media/2mG3TDbUTFY5UznyjS/giphy.gif" height="200" />
 
 Although (for obvious reasons, given his position) he can't describe most current detection methods, I would consider absorbing every post as "required reading" as an introduction to understanding what you are up against.
 
@@ -31,7 +31,7 @@ Then you'll need an good TypeScript friendly IDE:
 - [VS Code (Free) (Popular)](https://code.visualstudio.com/)
 - [WebStorm (Paid $5.90/m)](https://www.jetbrains.com/webstorm/)
 
-<img src="https://media.giphy.com/media/mBCTckh8N3YKfrNDqm/giphy.gif" width="400" />
+<img src="https://media.giphy.com/media/mBCTckh8N3YKfrNDqm/giphy.gif" height="200" />
 
 
 ## 🧠 Understanding Modern JavaScript 
@@ -53,6 +53,9 @@ If you've never worked with Node-based JavaScript or your prior experience is wi
 
 ## 🛡 TypeScript
 Given the `Puppeteer` and `Puppeteer-Extra` projects are written in TypeScript its recommend you start developing in TypeScript from the start to become familiar with the patterns and avoid learning bad habits (with vanilla JavaScript is prone to due to lack of strong typing / rules).
+
+<img src="https://media.giphy.com/media/o37e1VlwzOvFS/giphy.gif" height="200" />
+
 
 Below are some good introductory guides which you should read before starting your first project:
 - https://www.typescriptlang.org/docs/handbook/typescript-in-5-minutes.html
@@ -80,3 +83,5 @@ There isn't really any common project structure enforced by default, but you wil
 
 ## More to come! 
 Feel free to contribute / edit!
+
+<img src="https://media.giphy.com/media/11ZG6rpSpmMBfa/giphy.gif" height="200" />
