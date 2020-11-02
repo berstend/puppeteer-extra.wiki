@@ -3,17 +3,17 @@ Welcome to the puppeteer-extra wiki! This is where you can find some useful guid
 
 This wiki is open for general contribution, so if you've benefited from the community and have knowledge to share we encourage you to contribute!
 
-# Contents
+## Contents
 
-## Guides
+### Guides
 * [Common Stealth Issues](https://github.com/berstend/puppeteer-extra/wiki/Common-stealth-issues)
 * [Debugging Puppeteer](https://github.com/berstend/puppeteer-extra/wiki/How-to-debug-puppeteer)
 
-## Community
+### Community
 * [Community Discord Server](https://github.com/berstend/puppeteer-extra/wiki/Scraping-Chat)
 
-## Third-Party Tools
+### Third-Party Tools
 * [List Of Proxy Services](https://github.com/berstend/puppeteer-extra/wiki/Proxy-services)
 
-## Contributing
+### Contributing
 * [Formatting / TypeScript](https://github.com/berstend/puppeteer-extra/wiki/TypeScript-usage)
