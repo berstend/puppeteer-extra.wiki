@@ -13,9 +13,11 @@ Although learning a new language can be intimidating for a new developer, try no
 Many new developers to Puppeteer come from a Python/Selenium background. Unfortunately Selenium post 2019 is notoriously easy to detect _`(TODO: Add sources)`_, and most operators facing off against advanced anti-bot vendors have migrated. 
 
 ## 🕵‍♂ Why am I being detected?
-This is a much longer topic than can be adequately described here, but one blog that provides very well-articulated descriptions of just how easy it is to detect un-hardened automation tools is Antoine Vastel's blog which can be found here: https://antoinevastel.com
+If you've found this repo, it's safe to assume your use-case for Puppeteer / automation is not for browser-testing your own website. This means you've already encountered anti-bot detection countermeasures, or are about to _(lol)_. 
 
 <img src="https://media.giphy.com/media/2mG3TDbUTFY5UznyjS/giphy.gif" height="200" />
+
+This is a much longer topic than can be adequately described here, but one blog that provides very well-articulated descriptions of just how easy it is to detect un-hardened automation tools is Antoine Vastel's blog which can be found here: https://antoinevastel.com
 
 Although (for obvious reasons, given his position) he can't describe most current detection methods, I would consider absorbing every post as "required reading" as an introduction to understanding what you are up against.
 
