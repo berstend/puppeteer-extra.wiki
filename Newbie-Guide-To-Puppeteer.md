@@ -1,7 +1,10 @@
 # Newbie Guide To Puppeteer / Playwright
 This is a brief guide intended to help new developers get up and running with `Puppeteer` and `Puppeteer-Extra`. Additionally any good off-site guides can be linked to as recommended reading.
 
-Although learning a new language can be intimidating for a new developer, try not to get overwhelmed and tap out looking for a silver bullet. Anything "off the shelf" in regards to automation are notoriously poorly written, are unlikely to achieve your specific goals, and are much easier to detect than a custom solution. Whenever it gets hard, think about this; when you're reflecting on your life 30 years from now, would you have preferred to have learned an incredibly valuable skill, or used that time playing video games / binge watching tv?
+Although learning a new language can be intimidating for a new developer, try not to get overwhelmed and tap out looking for a silver bullet. Anything "off the shelf" in regards to automation are notoriously poorly written, are unlikely to achieve your specific goals, and are much easier to detect than a custom solution. 
+
+#### Tip
+> Whenever it gets hard, think about this; when you're reflecting on your life 30 years from now, would you have preferred to have learned an incredibly valuable skill, or used that time playing video games / binge watching tv?
 
 ## 🎭 Why Puppeteer / Playwright? (or "Why Selenium Won't Work")
 Many new developers to Puppeteer come from a Python/Selenium background. Unfortunately Selenium post 2019 is notoriously easy to detect _`(TODO: Add sources)`_, and most operators facing off against advanced anti-bot vendors have migrated. 
