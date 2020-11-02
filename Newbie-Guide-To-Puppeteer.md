@@ -9,8 +9,8 @@ Although learning a new language can be intimidating for a new developer, try no
 <img src="https://media.giphy.com/media/ZIqbJ5Tbm6N0I/giphy.gif" height="200" />
 
 
-## 🎭 Why Puppeteer / Playwright? (or "Why Selenium Won't Work")
-Many new developers to Puppeteer come from a Python/Selenium background. Unfortunately Selenium post 2019 is notoriously easy to detect _`(TODO: Add sources)`_, and most operators facing off against advanced anti-bot vendors have migrated. 
+## 🎭 Why Puppeteer / Playwright? (or _"Why Selenium Won't Work"_)
+Many new developers to Puppeteer come from a Python/Selenium background. Unfortunately Selenium post-2019 is notoriously easy to detect _`(TODO: Add sources)`_, and most operators facing off against advanced anti-bot vendors have migrated. 
 
 ## 🕵‍♂ Why am I being detected?
 If you've found this repo, it's safe to assume your use-case for Puppeteer / automation is not for browser-testing your own website. This means you've already encountered anti-bot detection countermeasures, or are about to _(lol)_. 
