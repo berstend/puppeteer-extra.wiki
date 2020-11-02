@@ -5,16 +5,16 @@ This wiki is open for general contribution, so if you've benefited from the comm
 
 ## Contents
 
-### Guides
+### 📖 Guides
 * [Newbie Guide To Puppeteer](https://github.com/berstend/puppeteer-extra/wiki/Newbie-Guide-To-Puppeteer)
 * [Common Stealth Issues](https://github.com/berstend/puppeteer-extra/wiki/Common-stealth-issues)
 * [Debugging Puppeteer](https://github.com/berstend/puppeteer-extra/wiki/How-to-debug-puppeteer)
 
-### Community
+### 🎉 Community
 * [Community Discord Server](https://github.com/berstend/puppeteer-extra/wiki/Scraping-Chat)
 
-### Third-Party Tools
+### 🧰 Third-Party Tools
 * [List Of Proxy Services](https://github.com/berstend/puppeteer-extra/wiki/Proxy-services)
 
-### Contributing
+### 💬 Contributing
 * [Formatting / TypeScript](https://github.com/berstend/puppeteer-extra/wiki/TypeScript-usage)
