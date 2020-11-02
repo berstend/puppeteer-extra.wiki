@@ -6,11 +6,16 @@ Although learning a new language can be intimidating for a new developer, try no
 #### Tip
 > Whenever it gets hard, think about this; when you're reflecting on your life 30 years from now, would you have preferred to have learned an incredibly valuable skill, or used that time playing video games / binge watching tv?
 
+<img src="https://media.giphy.com/media/ZIqbJ5Tbm6N0I/giphy.gif" width="400" />
+
+
 ## 🎭 Why Puppeteer / Playwright? (or "Why Selenium Won't Work")
 Many new developers to Puppeteer come from a Python/Selenium background. Unfortunately Selenium post 2019 is notoriously easy to detect _`(TODO: Add sources)`_, and most operators facing off against advanced anti-bot vendors have migrated. 
 
 ## 🕵‍♂ Why am I being detected?
 This is a much longer topic than can be adequately described here, but one blog that provides very well-articulated descriptions of just how easy it is to detect un-hardened automation tools is Antoine Vastel's blog which can be found here: https://antoinevastel.com
+
+<img src="https://media.giphy.com/media/2mG3TDbUTFY5UznyjS/giphy.gif" width="400" />
 
 Although (for obvious reasons, given his position) he can't describe most current detection methods, I would consider absorbing every post as "required reading" as an introduction to understanding what you are up against.
 
@@ -25,6 +30,8 @@ First up you'll need to install Node:
 Then you'll need an good TypeScript friendly IDE:
 - [VS Code (Free) (Popular)](https://code.visualstudio.com/)
 - [WebStorm (Paid $5.90/m)](https://www.jetbrains.com/webstorm/)
+
+<img src="https://media.giphy.com/media/mBCTckh8N3YKfrNDqm/giphy.gif" width="400" />
 
 
 ## 🧠 Understanding Modern JavaScript 
