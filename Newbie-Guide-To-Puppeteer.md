@@ -26,11 +26,13 @@ Although (for obvious reasons, given his position) he can't describe most curren
 
 Ok, enough talk, let's get started...
 
+#### Installing Node
 First up you'll need to install Node:
 - [With Node Version Manager (NVM)](https://itnext.io/nvm-the-easiest-way-to-switch-node-js-environments-on-your-machine-in-a-flash-17babb7d5f1b)
 - [With Direct Installation](https://nodejs.org/en/download/)
 - [Beginners Guide To Node](https://itnext.io/introduction-to-node-js-a-beginners-guide-to-node-js-and-npm-eca9c408f9fe)
 
+#### Choosing An IDE
 Then you'll need an good TypeScript friendly IDE:
 - [VS Code (Free) (Popular)](https://code.visualstudio.com/)
 - [WebStorm (Paid $5.90/m)](https://www.jetbrains.com/webstorm/)
