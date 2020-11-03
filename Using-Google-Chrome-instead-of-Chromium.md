@@ -7,8 +7,9 @@
 
 Example (Linux/Docker):
 ```js
-const puppeteer = require('puppeteer')
-  
+const puppeteer = require('puppeteer-extra')
+
+puppeteer.use(require('puppeteer-extra-plugin-stealth')());
 puppeteer
   .launch({ executablePath: '/usr/bin/google-chrome', args: ['--no-sandbox'] }).then(async browser => {
     const page = await browser.newPage()
