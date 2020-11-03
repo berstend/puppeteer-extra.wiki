@@ -167,7 +167,7 @@ import Puppeteer from "puppeteer"
 ```
 
 #### Puppeteer Extra
-Vanilla Puppeteer is nice and all, but how do I make it ...stealthy?
+Vanilla Puppeteer is nice and all, but how do I make it _...stealthy?_ 🕵‍♂
 
 <img src="https://user-images.githubusercontent.com/65471523/97958057-94c98480-1e00-11eb-9e18-3b2a80211a7d.png" height="300" />
 
