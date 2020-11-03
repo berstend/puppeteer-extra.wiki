@@ -84,6 +84,7 @@ Here's some resources to get you going:
 - https://www.aymen-loukil.com/en/blog-en/google-puppeteer-tutorial-with-examples/
 - https://github.com/checkly/puppeteer-examples
 
+#### Vanilla Puppeteer
 Broadly speaking, your first code should look something like this (extra points for using ES6 syntax):
 
 ```typescript
@@ -106,8 +107,11 @@ import Puppeteer from "puppeteer"
 
 ```
 
+#### Puppeteer Extra
+Vanilla Puppeteer is nice and all, but how do I make it ...stealthy?
 
-After you've mastered that, then move on to making your own stealth-enabled project based on `Puppeteer Extra` (this library!).
+<img src="https://user-images.githubusercontent.com/65471523/97958057-94c98480-1e00-11eb-9e18-3b2a80211a7d.png" height="300" />
+
 
 Here's a basic demo using `Puppeteer Extra` with the `Stealth` plugin. As an exercise, see if you can convert this vanilla ES6 JavaScript to TypeScript!
 
