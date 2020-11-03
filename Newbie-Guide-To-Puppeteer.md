@@ -78,7 +78,36 @@ Here's another one to get you started: https://code.visualstudio.com/docs/typesc
 #### Tip
 > A lot of the information published around modern JavaScript is targeted at browser. For automation, you need to focus entirely on Node guides for now - don't bother making anything web-based, you won't be using that skill-set, so trying to absorb this additional context is just going to lead to confusion.
 
-After you get your head around that, then start looking at very simple demo projects of `Puppeteer`. Then move on to making your own project based on `Puppeteer Extra` (this library!).
+Now you've gotten your head around the basics of a Node-based script, start looking at very simple demo projects of `Puppeteer`. 
+
+Here's some resources to get you going:
+- https://www.aymen-loukil.com/en/blog-en/google-puppeteer-tutorial-with-examples/
+- https://github.com/checkly/puppeteer-examples
+
+Broadly speaking, your first code should look something like this (extra points for using ES6 syntax):
+
+```typescript
+// We'll only need to import one package for this, make sure you've installed it with `npm install puppeteer/puppeteer`...
+import Puppeteer from "puppeteer"
+
+// We'll start with a self-executing async function.
+(async () => { 
+  // First let's create a new Browser instance.
+  const browser: Puppeteer.Browser = await Puppeteer.launch({headless: false})
+  // Then we need to instantiate a new Page.
+  const page: Puppeteer.Page = await browser.newPage()
+  // How about we take a quick screenshot of Google?
+  await page.setViewport({ width: 1280, height: 800 })
+  await page.goto('https://www.google.com')
+  await page.screenshot({ path: 'myscreenshot.png', fullPage: true })
+  // Always clean up your browser after use.
+  await browser.close()
+})()
+
+```
+
+
+After you've mastered that, then move on to making your own stealth-enabled project based on `Puppeteer Extra` (this library!).
 
 ## 🌿 Expanding Your Project
 As your project grows, you'll find you need to start abstracting components out of your single `demo.ts` file you've been working on to avoid a huge file that is impossible to follow.
