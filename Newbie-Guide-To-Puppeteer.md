@@ -48,13 +48,16 @@ You'll want to enforce some code style as well to avoid your code becoming a mes
 For this, we'll use ESLint and Prettier:
 
 - **Prettier** 
- - https://prettier.io/
- - https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
+  - https://prettier.io/
+  - https://github.com/prettier/prettier
+  - https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
 
 - **ESLint** 
- - https://eslint.org/
- - https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
- - https://www.digitalocean.com/community/tutorials/linting-and-formatting-with-eslint-in-vs-code
+  - https://eslint.org/
+  - https://github.com/eslint/eslint
+  - https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
+  - https://www.digitalocean.com/community/tutorials/linting-and-formatting-with-eslint-in-vs-code
+
 ```shell
 $ npm i -D typescript eslint  prettier 
 $ npm i -D eslint-config-prettier eslint-plugin-prettier @typescript-eslint/parser  @typescript-eslint prettier/@typescript-eslint
