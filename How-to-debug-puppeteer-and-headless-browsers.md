@@ -1,4 +1,32 @@
-# 3 different ways to debug puppeteer code
+# Seeing what a headless browser is doing
+
+## Use remote debugging
+
+```js
+const puppeteer = require("puppeteer-extra")
+
+puppeteer
+  .launch({
+    headless: true,
+    defaultViewport: null,
+    args: [
+      "--remote-debugging-port=9222",
+      "--remote-debugging-address=0.0.0.0",
+    ],
+  })
+  .then(async (browser) => {
+    const page = await browser.newPage()
+    await page.goto("https://bot.sannysoft.com")
+    console.log(`Go to chrome://inspect in your regular Chrome. ✨`)
+  })
+```
+
+* Add the two `--remote-debugging` chrome args as shown above
+* Go to `chrome://inspect` in your regular Google Chrome
+* You can now debug and follow your headless browser with screencasting and devtools
+
+
+# Other ways to debug puppeteer code
 
 ## 1) Use `node --inspect-brk` (local)
 ### Example
