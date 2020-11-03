@@ -58,6 +58,8 @@ For this, we'll use ESLint and Prettier:
   - https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
   - https://www.digitalocean.com/community/tutorials/linting-and-formatting-with-eslint-in-vs-code
 
+
+##### Installation
 ```shell
 $ npm i -D typescript eslint  prettier 
 $ npm i -D eslint-config-prettier eslint-plugin-prettier @typescript-eslint/parser  @typescript-eslint prettier/@typescript-eslint
