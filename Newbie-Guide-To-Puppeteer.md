@@ -45,8 +45,16 @@ You'll want to enforce some code style as well to avoid your code becoming a mes
 
 <img src="https://media.giphy.com/media/mBCTckh8N3YKfrNDqm/giphy.gif" height="200" />
 
-I'd recommend installing the following:
+For this, we'll use ESLint and Prettier:
 
+- **Prettier** 
+ - https://prettier.io/
+ - https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode
+
+- **ESLint** 
+ - https://eslint.org/
+ - https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint
+ - https://www.digitalocean.com/community/tutorials/linting-and-formatting-with-eslint-in-vs-code
 ```shell
 $ npm i -D typescript eslint  prettier 
 $ npm i -D eslint-config-prettier eslint-plugin-prettier @typescript-eslint/parser  @typescript-eslint prettier/@typescript-eslint
