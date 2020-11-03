@@ -1,4 +1,9 @@
-A list of proxy services suitable for headless browser usage.
+## Overview
+
+* The largest IP pool is offered by Luminati
+* A cheap way to get started is Packetstream
+
+## A list of proxy services suitable for headless browser usage.
 
 * https://zenscrape.com/
 * https://microleaves.com/
