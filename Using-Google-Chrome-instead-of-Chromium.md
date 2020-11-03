@@ -3,7 +3,7 @@
 - Chromium is the open-source browser that Google's Chrome browser is based on
 - By default puppeteer and playwright will use the Chromium browser they ship with
 - For extra stealthiness it's advised to use a regular Google Chrome browser instead
-- The biggest difference is proprietary codec support which is missing in Chromium, that a website can test for
+- The biggest difference is proprietary codec support which is missing in Chromium (which can be detected)
 
 Example (Linux/Docker):
 ```js
