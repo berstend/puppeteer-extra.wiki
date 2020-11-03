@@ -37,7 +37,53 @@ Then you'll need an good TypeScript friendly IDE:
 - [VS Code (Free) (Popular)](https://code.visualstudio.com/)
 - [WebStorm (Paid $5.90/m)](https://www.jetbrains.com/webstorm/)
 
+
+
+#### Code Quality (or _"Tidying Up Your Crappy Code with Marie Kondo"_)
+
+You'll want to enforce some code style as well to avoid your code becoming a mess...
+
 <img src="https://media.giphy.com/media/mBCTckh8N3YKfrNDqm/giphy.gif" height="200" />
+
+I'd recommend installing the following:
+
+```shell
+$ npm i -D typescript eslint  prettier 
+$ npm i -D eslint-config-prettier eslint-plugin-prettier @typescript-eslint/parser  @typescript-eslint prettier/@typescript-eslint
+```
+
+There's lots of ways to configure Prettier and ESLint, but here's a few example files to get you started. Create each one of these files in the root of your project and configure your IDE to use them.
+
+##### .eslintrc.json
+```json
+{
+  "parser":  "@typescript-eslint/parser",
+  "extends": [
+	"plugin:@typescript-eslint/recommended",
+	"plugin:prettier/recommended",
+	"prettier/@typescript-eslint"
+  ],
+  "plugins": [
+	"@typescript-eslint",
+	"prettier"
+  ],
+  "rules":   {
+	"semi":                               [
+	  "error",
+	  "never"
+	],
+	"no-debugger":                        "off",
+	"no-console":                         0
+  }
+}
+```
+##### .prettierrc.json
+```json
+{
+  "semi": false
+}
+
+```
 
 
 ## 🧠 Understanding Modern JavaScript 
