@@ -109,6 +109,100 @@ import Puppeteer from "puppeteer"
 
 After you've mastered that, then move on to making your own stealth-enabled project based on `Puppeteer Extra` (this library!).
 
+Here's a basic demo using `Puppeteer Extra` with the `Stealth` plugin. As an exercise, see if you can convert this vanilla ES6 JavaScript to TypeScript!
+
+```js
+// Import our required tooling.
+import puppeteer from "puppeteer-extra"
+import stealth from "puppeteer-extra-plugin-stealth"
+
+// Let's use some commonly used defaults to help us "hide" in the crowd...
+const options = {
+  headless: false,
+  ignoreHTTPSErrors: true,
+  args: [
+    "--no-sandbox",
+    "--disable-setuid-sandbox",
+    "--disable-sync",
+    "--ignore-certificate-errors",
+    "--lang=en-US,en;q=0.9",
+  ],
+  defaultViewport: { width: 1366, height: 768 },
+}
+
+;(async () => {
+  // Before we start, let's enable the Stealth plugin.
+  // In practice, you'd generally enable a bunch of specific evasions you require, but for now the defaults will be fine.
+  puppeteer.use(stealth())
+
+  // Create a new browser and initialize a page.
+  const browser = await puppeteer.launch(options)
+  const page = await browser.newPage()
+
+  // Let's scrape some data from a "scrape-friendly" site!
+  // We'll generally want to wait for the page to fully load which is acheived by waiting for the networkidle2 event.
+  await page.goto("https://scrapethissite.com/", { waitUntil: `networkidle2` })
+
+  // On the homepage, we want to find the button that links to the list of lessons.
+  const exploreSandboxButton = await page.$(`section#hero a[href="/pages/"]`)
+
+  // If we can't find the button, it means something went wrong!
+  if (!exploreSandboxButton) {
+    throw new Error(`Could not find sandbox button!`)
+  }
+
+  // Click the button with a delay between mousedown and mouseup events. In practice you would randomise this.
+  await exploreSandboxButton.click({ delay: 5 })
+
+  // Once we click the button the browser will start navigation to the next page, so let's wait for that.
+  await page.waitForNavigation({ waitUntil: "networkidle2" })
+
+  // Unfortunately the way Puppeteer (currently) scrolls is very easy to detect, so we'll need to send a raw CDP command.
+  // This is a just a bit of fund for the demo.
+  await page._client.send("Input.synthesizeScrollGesture", {
+    x: 0,
+    y: 0,
+    xDistance: 0,
+    yDistance: -100,
+  })
+
+  // If the element we are looking for doesn't exist, there's no point continuing.
+  const pagesDiv = await page.$("div#pages")
+  if (!pagesDiv) {
+    throw new Error(`Could not find pages container!`)
+  }
+
+  // Normally we'd avoid executing on-page JS where possible, but this is a good way to demonstrate how to execute a script within the page.
+  const lessonList = await page.evaluate(async () => {
+    let results = []
+
+    // Get all the divs with the class "page", this is our list of Lessons.
+    const lessons = document.querySelectorAll("div.page")
+
+    // Parse the important information from each div.
+    lessons.forEach((lesson) => {
+      results.push({
+        title: lesson.querySelector("h3.page-title"),
+        description: lesson.querySelector("p.lead"),
+      })
+    })
+
+    // Return the results we have scraped.
+    return results
+  })
+
+  // If everything worked on-page, we should have a collection of lessons!
+  console.log("Lessons: ", lessonList)
+
+  // Clean up
+  await page.close()
+
+  // Exit!
+  process.exit()
+})()
+
+```
+
 ## 🌿 Expanding Your Project
 As your project grows, you'll find you need to start abstracting components out of your single `demo.ts` file you've been working on to avoid a huge file that is impossible to follow.
 
