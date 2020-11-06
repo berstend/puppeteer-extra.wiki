@@ -7,6 +7,8 @@ The type of proxy you require will depend up the sophistication of your adversar
 * A cheap way to get started is Packetstream
 * 4G IPs are generally required for any long-term social media operation.
 
+<img src="https://media.giphy.com/media/CdXIrikpXFqhO/giphy.gif" width="260"/>
+
 ## A list of proxy services suitable for headless browser usage.
 
 * https://zenscrape.com/
@@ -35,6 +37,9 @@ The type of proxy you require will depend up the sophistication of your adversar
 * https://proxyline.net/en
 * https://buy.fineproxy.org/
 
-## Roll your own
+## DIY / Roll your own
+
+<img src="https://media.giphy.com/media/26ybv8G6D2hUAXCQE/giphy.gif" width="300"/>
+
 * https://proxidize.com/
 * https://github.com/z3APA3A/3proxy
