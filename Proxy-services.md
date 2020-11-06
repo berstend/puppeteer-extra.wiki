@@ -1,7 +1,11 @@
-## Overview
+# 🛡 Proxies
 
+## Overview
+The type of proxy you require will depend up the sophistication of your adversary.
+ 
 * The largest IP pool is offered by Luminati
 * A cheap way to get started is Packetstream
+* 4G IPs are generally required for any long-term social media operation.
 
 ## A list of proxy services suitable for headless browser usage.
 
@@ -23,10 +27,14 @@
 * https://packetstream.io/
 * https://www.ipproxy.info/
 
-Russian services (use the translate feature of your browser):
+##### Russian services (use the translate feature of your browser):
 * https://nosok.org/en
 * https://proxywhite.com/
 * https://youproxy.ru/
 * https://proxy6.net/en
 * https://proxyline.net/en
 * https://buy.fineproxy.org/
+
+## Roll your own
+* https://proxidize.com/
+* https://github.com/z3APA3A/3proxy
