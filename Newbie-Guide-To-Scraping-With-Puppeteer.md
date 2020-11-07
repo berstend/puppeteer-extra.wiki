@@ -221,7 +221,7 @@ const options = {
   await page.waitForNavigation({ waitUntil: "networkidle2" })
 
   // Unfortunately the way Puppeteer (currently) scrolls is very easy to detect, so we'll need to send a raw CDP command.
-  // This is a just a bit of fund for the demo.
+  // This is a just a bit of fun for the demo. In practice you would loop this with random distances util you reach your target Y position.
   await page._client.send("Input.synthesizeScrollGesture", {
     x: 0,
     y: 0,
