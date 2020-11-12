@@ -7,6 +7,7 @@ This wiki is open for general contribution, so if you've benefited from the comm
 
 ### 📖 Guides
 * [Newbie Guide To Scraping With Puppeteer](https://github.com/berstend/puppeteer-extra/wiki/Newbie-Guide-To-Scraping-With-Puppeteer)
+* [Newbie Puppeteer Starter Kit](https://github.com/prescience-data/foundation)
 * [Common Stealth Issues](https://github.com/berstend/puppeteer-extra/wiki/Common-stealth-issues)
 * [How to debug puppeteer and headless browsers](https://github.com/berstend/puppeteer-extra/wiki/How-to-debug-puppeteer-and-headless-browsers)
 * [Using Google Chrome instead of Chromium](https://github.com/berstend/puppeteer-extra/wiki/Using-Google-Chrome-instead-of-Chromium)
