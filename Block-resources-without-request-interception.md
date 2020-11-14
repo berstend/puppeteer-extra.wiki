@@ -23,3 +23,6 @@ const blockedResources = [
 
 await page._client.send('Network.setBlockedURLs', { urls: blockedResources });
 ```
+
+Note: The above will use the underlying CDP (Chrome Devtools Protocol) directly, documentation for `Network.setBlockedURLs` [can be found here](https://chromedevtools.github.io/devtools-protocol/tot/Network/#method-setBlockedURLs).
+
