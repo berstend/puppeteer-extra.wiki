@@ -32,7 +32,7 @@
 * We rewrote the plugin framework in 2020 to support Playwright as well
   * A new `automation-extra` package acts as a shared foundation for all drivers
   * [`playwright-extra`] & `puppeteer-extra` are slim entry points for `automation-extra`
-  * New plugins will be based off `automation-extra-plugin`, which supports Playwright & Puppeteer methods
+  * New plugins will be based off `automation-extra-plugin`, which supports Playwright & Puppeteer events
 
 #### Plugin support
 
