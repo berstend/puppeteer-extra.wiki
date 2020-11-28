@@ -26,12 +26,12 @@
 
 ### puppeteer-extra, playwright-extra, automation-extra
 
-* We started the project in 2018 with `puppeteer-extra`, a modular plugin framework for Puppeteer
+* We started the project in 2018 with [`puppeteer-extra`], a modular plugin framework for Puppeteer
   * We introduced popular plugins like `stealth` and `recaptcha`
   * Plugins are based off `puppeteer-extra-plugin`
 * We rewrote the plugin framework in 2020 to support Playwright as well
   * A new `automation-extra` package acts as a shared foundation for all drivers
-  * `playwright-extra` & `puppeteer-extra` are slim entry points for `automation-extra`
+  * [`playwright-extra`] & `puppeteer-extra` are slim entry points for `automation-extra`
   * New plugins will be based off `automation-extra-plugin`, which supports Playwright & Puppeteer methods
 
 #### Plugin support
@@ -59,6 +59,7 @@
 * The biggest difference between the two is Playwright heavily using the concept of "browser contexts"
 
 <!-- Links -->
+[`playwright-extra`]: https://github.com/berstend/puppeteer-extra/tree/master/packages/playwright-extra
 [playwright-extra]: https://github.com/berstend/puppeteer-extra/tree/master/packages/playwright-extra
 [puppeteer-extra]: https://github.com/berstend/puppeteer-extra/tree/master/packages/puppeteer-extra
-
+[`puppeteer-extra`]: https://github.com/berstend/puppeteer-extra/tree/master/packages/puppeteer-extra
