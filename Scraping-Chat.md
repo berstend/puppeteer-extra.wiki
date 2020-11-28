@@ -7,4 +7,4 @@ We have a chat community hosted on a discord server to discuss scraping and head
 - Provide as much info as possible when asking your question
 - Make it easy for others to understand and reproduce your issue
 
-There are additional private channels where we discuss challenges & solutions regarding more advanced scraping issues, in order to be invited you must've been active before. :-)
+There are additional private channels where we discuss challenges & solutions regarding more advanced scraping issues, in order to be invited you must've been active before (and positively stood out). :-)
