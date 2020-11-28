@@ -1,4 +1,4 @@
-We have a chat community hosted on a discord server to discuss scraping and headless browser related topics and for members to help each other:
+We have a friendly chat community hosted on a discord server to discuss scraping and headless browser related topics and for members to help each other:
 
 > https://discord.gg/vz7PeKk
 
