@@ -11,7 +11,7 @@
 - **Choose Playwright**
   - if you need to use browsers other than Chrome/Chromium right now
 - **Choose Puppeteer**
-  - if you rely on being able to use plugins like `stealth` right now
+  - if you rely on being able to use plugins like [`stealth`](https://github.com/berstend/puppeteer-extra/tree/master/packages/puppeteer-extra-plugin-stealth) right now
 
 
 ## A little bit of history
