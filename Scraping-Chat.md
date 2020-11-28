@@ -2,4 +2,9 @@ We have a chat community hosted on a discord server to discuss scraping and head
 
 > https://discord.gg/vz7PeKk
 
-There are additional private channels where we discuss challenges & solutions regarding more advanced scraping issues, in order to join you must've been active in our Issue tracker before (as a sort of vetting process). :-)
+**Note: If you're a beginner and intent to ask questions:**
+- Please be respectful and appreciate that others help you for free
+- Provide as much info as possible when asking your question
+- Make it easy for others to understand and reproduce your issue
+
+There are additional private channels where we discuss challenges & solutions regarding more advanced scraping issues, in order to be invited you must've been active before. :-)
