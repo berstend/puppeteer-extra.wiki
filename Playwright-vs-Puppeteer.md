@@ -6,18 +6,25 @@
 - They share the same roots and their APIs (e.g. `page.goto()`) are often the same or very similar
 
 ### TL;DR - Which one should I use?
-Switching them out later is relatively easy as their APIs are so similar, so you should choose based on your current needs:
+> Switching them out later is relatively easy as their APIs are so similar, so you should choose based on your current needs.
 
 - **Choose Playwright**
   - if you need to use browsers other than Chrome/Chromium right now
 - **Choose Puppeteer**
   - if you rely on being able to use plugins like `stealth` right now
 
----
 
 ## A little bit of history
 
-### `puppeteer-extra`, `playwright-extra`, `automation-extra`
+### Puppeteer & Playwright
+
+* Puppeteer started as official Google project in 2017 and quickly gained popularity
+  * It's considered to be the first modern browser automation tool, after projects like Selenium and PhantomJS
+* Playwright started in 2020 after Microsoft ~~bought~~ hired a few of the core Puppeteer maintainers
+  * They started fresh with prior experience: TypeScript and multi-browser support from the get go 
+* Both are actively maintained and push regular updates
+
+### puppeteer-extra, playwright-extra, automation-extra
 
 * We started the project in 2018 with `puppeteer-extra`, a modular plugin framework for Puppeteer
   * We introduced popular plugins like `stealth` and `recaptcha`
@@ -35,15 +42,10 @@ Switching them out later is relatively easy as their APIs are so similar, so you
 * You can recognize new plugins by their package name: `@extra/foobar` as opposed to `puppeteer-extra-plugin-foobar`
 
 
-### Puppeteer & Playwright
 
-* Puppeteer started as official Google project in 2017 and quickly gained popularity
-  * It's considered to be the first modern browser automation tool, after projects like Selenium and PhantomJS
-* Playwright started in 2020 after Microsoft ~~bought~~ hired a few of the core Puppeteer maintainers
-  * They started fresh with prior experience: TypeScript and multi-browser support from the get go 
-* Both are actively maintained and push regular updates
+## Differences
 
-## Browser support
+### Browser support
 
 * Playwright has first class support for Chromium, Firefox and Webkit browsers
   * They accomplish this by maintaining a set of [browser patches](https://github.com/microsoft/playwright/tree/master/browser_patches) and shipping custom binaries
@@ -52,6 +54,11 @@ Switching them out later is relatively easy as their APIs are so similar, so you
   * Their Firefox support is currently no match for Playwright, even basic features are missing
 
 
-## Conceptual differences
+### Conceptual differences
 
 * The biggest difference between the two is Playwright heavily using the concept of "browser contexts"
+
+<!-- Links -->
+[playwright-extra]: https://github.com/berstend/puppeteer-extra/tree/master/packages/playwright-extra
+[puppeteer-extra]: https://github.com/berstend/puppeteer-extra/tree/master/packages/puppeteer-extra
+
