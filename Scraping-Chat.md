@@ -1,3 +1,5 @@
+[![Discord](https://img.shields.io/discord/737009125862408274)](https://github.com/berstend/puppeteer-extra/wiki/Scraping-Chat) 
+
 We have a friendly chat community hosted on a discord server to discuss scraping and headless browser related topics and for members to help each other:
 
 > https://discord.gg/vz7PeKk
