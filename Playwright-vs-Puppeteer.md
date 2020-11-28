@@ -1,6 +1,6 @@
 # Playwright vs. Puppeteer
 
-## General
+## Gist
 - [Playwright](https://github.com/microsoft/playwright/) and [Puppeteer](https://github.com/puppeteer/puppeteer/) are modern browser automation libraries to control real browsers with code
 - Both are Node.js based and use the [Chrome DevTools Protocol](https://chromedevtools.github.io/devtools-protocol/) (CDP) behind the scenes
 - They share the same roots and their APIs (e.g. `page.goto()`) are often the same or very similar
