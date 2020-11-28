@@ -35,7 +35,7 @@ Switching them out later is relatively easy as their APIs are so similar, so you
 * You can recognize new plugins by their package name: `@extra/foobar` as opposed to `puppeteer-extra-plugin-foobar`
 
 
-## Puppeteer & Playwright
+### Puppeteer & Playwright
 
 * Puppeteer started as official Google project in 2017 and quickly gained popularity
   * It's considered to be the first modern browser automation tool, after projects like Selenium and PhantomJS
