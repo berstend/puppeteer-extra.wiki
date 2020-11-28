@@ -49,6 +49,7 @@
 
 * Playwright has first class support for Chromium, Firefox and Webkit browsers
   * They accomplish this by maintaining a set of [browser patches](https://github.com/microsoft/playwright/tree/master/browser_patches) and shipping custom binaries
+  * They introduced a unified wire protocol which internally translates to CDP, Juggler, WDP
 * Puppeteer has been heavily Chromium focussed and only recently added Firefox support to their core
   * Instead of maintaining patches they work with the browser vendors to improve their CDP functionality
   * Their Firefox support is currently no match for Playwright, even basic features are missing
