@@ -6,7 +6,7 @@
 - They share the same roots and their APIs (e.g. `page.goto()`) are often the same or very similar
 
 ### TL;DR - Which one should I use?
-> Switching them out later is relatively easy as their APIs are so similar, so you should choose based on your current needs.
+> Switching them out later is relatively easy as their APIs are so similar, choose based on your current needs.
 
 - **Choose Playwright**
   - if you need to use browsers other than Chrome/Chromium right now
