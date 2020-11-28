@@ -57,7 +57,7 @@
 
 ### Conceptual differences
 
-* The biggest difference between the two (in API usage) is Playwright heavily using the concept of ["browser contexts"](https://playwright.dev/#path=docs%2Fcore-concepts.md&q=browser-contexts)
+* The biggest difference between the two (in API usage) is Playwright heavily using the concept of [browser contexts](https://playwright.dev/#path=docs%2Fcore-concepts.md&q=browser-contexts)
 
 ## Further reading
 
