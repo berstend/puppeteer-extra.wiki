@@ -4,7 +4,7 @@ We have a friendly chat community hosted on a discord server to discuss scraping
 
 > https://discord.gg/vz7PeKk
 
-**Note: If you're a beginner and intent to ask questions:**
+**Note: If you're a beginner and intend to ask questions:**
 - Search the [issue tracker](https://github.com/berstend/puppeteer-extra/issues?q=is%3Aissue) to see if your question has been answered already
 - Please be respectful and appreciate that others help you for free
 - Provide as much info as possible when asking your question
