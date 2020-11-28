@@ -57,10 +57,21 @@
 
 ### Conceptual differences
 
-* The biggest difference between the two is Playwright heavily using the concept of "browser contexts"
+* The biggest difference between the two (in API usage) is Playwright heavily using the concept of ["browser contexts"](https://playwright.dev/#path=docs%2Fcore-concepts.md&q=browser-contexts)
+
+## Further reading
+
+* **Playwright**
+  * [Github](https://github.com/microsoft/playwright/) | [Documentation](https://playwright.dev/) | [API reference](https://playwright.dev/#?path=docs/api.md)
+* **Puppeteer**
+  * [Github]() | [Documentation](https://pptr.dev/) | [API reference](https://pptr.dev/#?product=Puppeteer&show=api-class-puppeteer)
+  * Is Puppeteer Firefox ready yet? https://puppeteer.github.io/ispuppeteerfirefoxready/
+
+
 
 <!-- Links -->
 [`playwright-extra`]: https://github.com/berstend/puppeteer-extra/tree/master/packages/playwright-extra
 [playwright-extra]: https://github.com/berstend/puppeteer-extra/tree/master/packages/playwright-extra
 [puppeteer-extra]: https://github.com/berstend/puppeteer-extra/tree/master/packages/puppeteer-extra
 [`puppeteer-extra`]: https://github.com/berstend/puppeteer-extra/tree/master/packages/puppeteer-extra
+
