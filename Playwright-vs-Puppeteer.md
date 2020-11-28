@@ -53,7 +53,7 @@
 * Puppeteer has been heavily Chromium focussed and only recently added Firefox support to their core
   * Instead of maintaining patches they work with the browser vendors to improve their CDP functionality
   * Their Firefox support is currently no match for Playwright, even basic features are missing
-
+* Both ship with their own Chromium version, a regular Chrome browser (ideally dev/canary versions) can be used as well
 
 ### Conceptual differences
 
