@@ -24,7 +24,7 @@
   * They started fresh with prior experience: TypeScript and multi-browser support from the get go 
 * Both are actively maintained and push regular updates
 
-### puppeteer-extra, playwright-extra, automation-extra
+### Plugin framework: puppeteer-extra, playwright-extra, automation-extra
 
 * We started the project in 2018 with [`puppeteer-extra`], a modular plugin framework for Puppeteer
   * We introduced popular plugins like `stealth` and `recaptcha`
