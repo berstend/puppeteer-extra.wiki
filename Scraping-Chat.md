@@ -6,11 +6,11 @@ We have a friendly chat community hosted on a discord server to discuss scraping
 > https://discord.gg/vz7PeKk
 
 **Note: If you're a beginner and intend to ask questions:**
-- Search the [issue tracker](https://github.com/berstend/puppeteer-extra/issues?q=is%3Aissue) to see if your question has been answered already
-- Please be respectful and appreciate that others help you for free
-- Provide as much info as possible when asking your question
-- Make it easy for others to understand and reproduce your issue
-- Use [code fences](https://support.discord.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline-) when posting code
+- Search the [issue tracker](https://github.com/berstend/puppeteer-extra/issues?q=is%3Aissue) to see if your question has been answered already.
+- Please be respectful and appreciate that others help you for free.
+- Provide as much info as possible when asking your question.
+- Make it easy for others to understand and reproduce your issue.
+- Use [code fences](https://support.discord.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline-) when posting code.
 
 ## Private Channels
 There are additional private channels where we discuss challenges and solutions regarding more advanced scraping issues. 
