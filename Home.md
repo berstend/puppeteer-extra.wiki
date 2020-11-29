@@ -6,12 +6,16 @@ This wiki is open for general contribution, so if you've benefited from the comm
 ## Contents
 
 ### 📖 Guides
-* [Newbie Guide To Scraping With Puppeteer](https://github.com/berstend/puppeteer-extra/wiki/Newbie-Guide-To-Scraping-With-Puppeteer)
-* [Newbie Puppeteer Starter Kit](https://github.com/prescience-data/foundation)
+* [Playwright vs Puppeteer](https://github.com/berstend/puppeteer-extra/wiki/Playwright-vs-Puppeteer)
 * [Common Stealth Issues](https://github.com/berstend/puppeteer-extra/wiki/Common-stealth-issues)
 * [How to debug puppeteer and headless browsers](https://github.com/berstend/puppeteer-extra/wiki/How-to-debug-puppeteer-and-headless-browsers)
 * [Using Google Chrome instead of Chromium](https://github.com/berstend/puppeteer-extra/wiki/Using-Google-Chrome-instead-of-Chromium)
 * [Blocking Resources](https://github.com/berstend/puppeteer-extra/wiki/Block-resources-without-request-interception)
+* [Scraping Terminology](https://github.com/berstend/puppeteer-extra/wiki/Terminology)
+
+### 👨‍🏫 Newbies
+* [Newbie Guide To Scraping With Puppeteer](https://github.com/berstend/puppeteer-extra/wiki/Newbie-Guide-To-Scraping-With-Puppeteer)
+* [Newbie Puppeteer Starter Kit](https://github.com/prescience-data/foundation)
 
 ### 🎉 Community [![Discord](https://img.shields.io/discord/737009125862408274)](https://github.com/berstend/puppeteer-extra/wiki/Scraping-Chat)
 * [Community Discord Server](https://github.com/berstend/puppeteer-extra/wiki/Scraping-Chat)
