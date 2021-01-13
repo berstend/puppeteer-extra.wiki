@@ -6,6 +6,7 @@ If in doubt please use the following `tsconfig` (or compare with yours if you ru
 
 ```json
 {
+  "$schema": "http://json.schemastore.org/tsconfig",
   "compilerOptions": {
     "outDir": "./dist",
     "target": "es2017",
@@ -77,4 +78,54 @@ Add your ambient types to your `Extra` project's `tsconfig.json`:
         "./src/typings/puppeteer.ts", // Add your ambient types...
         "./src" // Your main project...
     ]
+```
+
+# Alternate TSConfig
+
+This is a stricter `tsconfig.json` example for more experienced users:
+
+```json
+
+{
+  "$schema": "http://json.schemastore.org/tsconfig",
+  "compilerOptions": {
+    "allowJs": false,
+    "allowSyntheticDefaultImports": true,
+    "declaration": true,
+    "emitDecoratorMetadata": true,
+    "esModuleInterop": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "lib": [
+      "ES2020",
+      "ES2020.BigInt",
+      "ES2020.Promise",
+      "ES2020.String",
+      "ES2020.Symbol.WellKnown",
+      "dom"
+    ],
+    "types": ["node"],
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitAny": true,
+    "noImplicitReturns": true,
+    "noUnusedLocals": true,
+    "forceConsistentCasingInFileNames": true,
+    "noUnusedParameters": true,
+    "removeComments": false,
+    "resolveJsonModule": true,
+    "sourceMap": true,
+    "inlineSources": true,
+    "strict": true,
+    "declarationMap": true,
+    "strictNullChecks": true,
+    "target": "ES2019"
+    "outDir": "lib",
+    "rootDir": "src"
+  },
+  "include": ["src/**/*"],
+  "exclude": ["lib", "node_modules"]
+}
+
 ```
