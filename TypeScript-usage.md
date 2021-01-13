@@ -36,3 +36,33 @@ If in doubt please use the following `tsconfig` (or compare with yours if you ru
 
 Full example files:
 * https://github.com/berstend/puppeteer-extra/issues/85#issuecomment-560867724
+
+
+# Augmenting Puppeteer Types
+
+With ambient type defs you are able to fix any missing Puppeteer types required in your project. 
+
+```typescript
+import ProtocolMapping from "devtools-protocol/types/protocol-mapping"
+
+/**
+ * Declare ambient module to augment Puppeteer types.
+ * Make sure to bundle this with your project's exported types.
+ * @file {typings/puppeteer.ts}
+ */
+declare module "puppeteer" {
+  /** Extend Puppeteer Page type with `_client`. **/
+  export interface Page {
+    readonly _client: Connection
+  }
+
+  /** Define Connection type sourced from Puppeteer lib. **/
+  export interface Connection {
+    send<T extends keyof ProtocolMapping.Commands>(
+      method: T,
+      ...paramArgs: ProtocolMapping.Commands[T]["paramsType"]
+    ): Promise<ProtocolMapping.Commands[T]["returnType"]>
+  }
+}
+
+```
