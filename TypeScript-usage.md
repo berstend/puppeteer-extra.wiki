@@ -120,12 +120,12 @@ This is a stricter `tsconfig.json` example for more experienced users:
     "strict": true,
     "declarationMap": true,
     "strictNullChecks": true,
-    "target": "ES2019"
+    "target": "ES2019",
     "outDir": "lib",
     "rootDir": "src"
   },
   "include": ["src/**/*"],
-  "exclude": ["lib", "node_modules"]
+  "exclude": ["lib", "dist", "build", "node_modules", "test/**/*.spec.ts"]
 }
 
 ```
