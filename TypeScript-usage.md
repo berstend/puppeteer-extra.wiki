@@ -1,3 +1,5 @@
+# Typescript support
+
 `puppeteer-extra` and most plugins are written in TS, so you get perfect type support out of the box. :)
 
 If in doubt please use the following `tsconfig` (or compare with yours if you run into import issues):
@@ -38,8 +40,11 @@ If in doubt please use the following `tsconfig` (or compare with yours if you ru
 Full example files:
 * https://github.com/berstend/puppeteer-extra/issues/85#issuecomment-560867724
 
+---
 
-# Augmenting Puppeteer Types
+# Troubleshooting
+
+## Augmenting Puppeteer Types
 
 With ambient type defs you are able to fix any missing Puppeteer types required in your project. 
 
@@ -80,7 +85,7 @@ Add your ambient types to your `Extra` project's `tsconfig.json`:
     ]
 ```
 
-# Alternate TSConfig
+## Alternate TSConfig
 
 This is a stricter `tsconfig.json` example for more experienced users:
 
