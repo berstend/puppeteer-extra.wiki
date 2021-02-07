@@ -5,15 +5,13 @@
 - Both are Node.js based and use the [Chrome DevTools Protocol](https://chromedevtools.github.io/devtools-protocol/) (CDP) behind the scenes
 - They share the same roots and their APIs _(e.g. `page.goto()`)_ are often the same or very similar
 
-<br/>
+#### TL;DR - Which one should I use?
 
-> #### TL;DR - Which one should I use?
-> Switching them out later is relatively easy as their APIs are so similar, choose based on your current needs.
->
-> - **Choose Playwright**
->   - If you need to use browsers other than Chrome/Chromium right now.
-> - **Choose Puppeteer**
->   - If you rely on being able to use pre-made plugins like [`stealth`](https://github.com/berstend/puppeteer-extra/tree/master/packages/puppeteer-extra-plugin-stealth) right now.
+Switching them out later is relatively easy as their APIs are so similar, choose based on your current needs.
+ - **Choose Playwright**
+   - If you need to use browsers other than Chrome/Chromium right now.
+ - **Choose Puppeteer**
+   - If you rely on being able to use pre-made plugins like [`stealth`](https://github.com/berstend/puppeteer-extra/tree/master/packages/puppeteer-extra-plugin-stealth) right now.
 <br/><br/>
 
 ## 👨‍🏫 A little bit of history...
