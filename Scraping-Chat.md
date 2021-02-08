@@ -18,7 +18,10 @@ We're trying to build a friendly and developer focussed community. As our commun
   - _Don't ask "Is someone here who can help me" - just post your complete question_
 - Make it easy for others to understand and reproduce your issue
 - If someone suggests a solution follow up if it worked and thank the member
-- Use [code fences](https://support.discord.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline-) when posting code (with the language to enable colors)
+- Use [code fences](https://support.discord.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline-) when posting code (with the language to enable colors) <br/> ![code fences](https://i.imgur.com/lZpyjzm.png)
+
+
+
 
 ### Other guidelines
 - As with all text communications: Err on the side of being overly friendly, rather than mistaken as unfriendly
