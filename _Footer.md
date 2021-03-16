@@ -1,1 +1,0 @@
-> Join the Discord party @ [Scraping Chat](https://github.com/berstend/puppeteer-extra/wiki/Scraping-Chat)
