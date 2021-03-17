@@ -1,5 +1,7 @@
 # Playwright vs. Puppeteer
 
+> ⚡ Note: Installation instruction for the beta version of the upcoming `playwright-extra` [can be found here](https://github.com/berstend/puppeteer-extra/issues/454).
+
 ## Gist
 - [Playwright](https://github.com/microsoft/playwright/) and [Puppeteer](https://github.com/puppeteer/puppeteer/) are modern browser automation libraries to control real browsers with code
 - Both are Node.js based and use the [Chrome DevTools Protocol](https://chromedevtools.github.io/devtools-protocol/) (CDP) behind the scenes
