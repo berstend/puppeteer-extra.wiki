@@ -20,6 +20,7 @@ We're trying to build a friendly and developer focussed community. As our commun
 - Make it easy for others to understand and reproduce your issue.
 - If someone suggests a solution follow up if it worked and thank the member.
 - **Don't delete messages** - it's super sketchy and makes people trying to help you look like they are talking to themselves. If you found a solution, update the chat some anyone already helping knows to stop.
+- Do not @everyone in a server with 1,000+ members unless you enjoy the heat.
 - Use [code fences](https://support.discord.com/hc/en-us/articles/210298617-Markdown-Text-101-Chat-Formatting-Bold-Italic-Underline-) when posting code (with the language to enable colors) <br/> ![code fences](https://i.imgur.com/lZpyjzm.png)
 
 
