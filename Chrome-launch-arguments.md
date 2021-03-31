@@ -1,10 +1,20 @@
+## Overview
+
 Chrome supports a variety of launch arguments/flags/switches, here are a few references:
 
 - https://peter.sh/experiments/chromium-command-line-switches/
 - https://github.com/GoogleChrome/chrome-launcher/blob/master/docs/chrome-flags-for-tools.md
 - https://niek.github.io/chrome-features/
 
-## Hide while still being headful
+## Tipps
+
+
+### Docker specific flags
+
+> I had similar issues (running multiple concurrent Chrome in the same container) in the past that were resolved with --no-xshm, not sure what the relation is to zygote processes
+
+
+### Hide while still being headful
 
 Useful when you can't use Xvfb.
 `--window-position=-10000,10000`
