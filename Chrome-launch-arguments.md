@@ -9,7 +9,7 @@ Chrome supports a variety of launch arguments/flags/switches, here are a few ref
 ## Tipps
 
 
-### Docker specific flags
+### Improving larger scale automation
 
 > '--no-zygote' was a actually a solution to the zombie processes spawning in my puppeteer-cluster
 
