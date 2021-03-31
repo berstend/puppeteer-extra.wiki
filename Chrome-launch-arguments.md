@@ -11,12 +11,14 @@ Chrome supports a variety of launch arguments/flags/switches, here are a few ref
 
 ### Improving larger scale automation
 
+#### `--no-zygote`
 > '--no-zygote' was a actually a solution to the zombie processes spawning in my puppeteer-cluster
 
-> I had similar issues (running multiple concurrent Chrome in the same container) in the past that were resolved with --no-xshm, not sure what the relation is to zygote processes
+#### `--no-xshm`
+> I had similar issues (running multiple concurrent Chrome in the same container) in the past that were resolved with --no-xshm
 
 
-### Hide while still being headful
+### Other
 
-Useful when you can't use Xvfb.
-`--window-position=-10000,10000`
+#### `--window-position`
+> Hide while still being headful, useful when you can't use Xvfb.`--window-position=-10000,10000`
