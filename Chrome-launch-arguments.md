@@ -11,6 +11,8 @@ Chrome supports a variety of launch arguments/flags/switches, here are a few ref
 
 ### Docker specific flags
 
+> '--no-zygote' was a actually a solution to the zombie processes spawning in my puppeteer-cluster
+
 > I had similar issues (running multiple concurrent Chrome in the same container) in the past that were resolved with --no-xshm, not sure what the relation is to zygote processes
 
 
