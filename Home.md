@@ -12,6 +12,7 @@ This wiki is open for general contribution, so if you've benefited from the comm
 * [Using Google Chrome instead of Chromium](https://github.com/berstend/puppeteer-extra/wiki/Using-Google-Chrome-instead-of-Chromium)
 * [Blocking Resources](https://github.com/berstend/puppeteer-extra/wiki/Block-resources-without-request-interception)
 * [Scraping Terminology](https://github.com/berstend/puppeteer-extra/wiki/Terminology)
+* [Chrome Launch Arguments](https://github.com/berstend/puppeteer-extra/wiki/Chrome-launch-arguments)
 
 ### 👨‍🏫 Newbies
 * [Newbie Guide To Scraping With Puppeteer](https://github.com/berstend/puppeteer-extra/wiki/Newbie-Guide-To-Scraping-With-Puppeteer)
