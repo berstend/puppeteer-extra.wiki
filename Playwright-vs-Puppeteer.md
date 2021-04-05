@@ -63,9 +63,9 @@ Switching them out later is relatively easy as their APIs are so similar, choose
 ## 📚 Further Reading
 
 * **Playwright**
-  * [Github](https://github.com/microsoft/playwright/) | [Documentation](https://playwright.dev/) | [API reference](https://playwright.dev/#?path=docs/api.md)
+  * [GitHub](https://github.com/microsoft/playwright/) | [Documentation](https://playwright.dev/) | [API reference](https://playwright.dev/#?path=docs/api.md)
 * **Puppeteer**
-  * [Github]() | [Documentation](https://pptr.dev/) | [API reference](https://pptr.dev/#?product=Puppeteer&show=api-class-puppeteer)
+  * [GitHub](https://github.com/puppeteer/puppeteer) | [Documentation](https://pptr.dev/) | [API reference](https://pptr.dev/#?product=Puppeteer&show=api-class-puppeteer)
   * Is Puppeteer Firefox ready yet? https://puppeteer.github.io/ispuppeteerfirefoxready/
 
 
