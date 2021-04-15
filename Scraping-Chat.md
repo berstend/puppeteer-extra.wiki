@@ -27,7 +27,7 @@ We're trying to build a friendly and developer focussed community. As our commun
 
 ### Other guidelines
 - As with all text communications: Err on the side of being overly friendly, rather than mistaken as unfriendly
-  - Toxic behavior will not be tolerated and the moderators will remove these users swiftly
+  - Toxic or aggressive behavior will not be tolerated and the moderators will remove these users swiftly
 - Do your homework, don't ask questions that a simple google search would answer
 - English is the common denominator language we've chosen
 
