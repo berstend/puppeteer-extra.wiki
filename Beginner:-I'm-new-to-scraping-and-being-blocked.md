@@ -2,7 +2,7 @@
 
 This wiki aims to be a beginner friendly entry point in understanding why this could happen and how to mitigate it.
 
-> Disclaimer: This document is only relevant if there are issues, if your custom shell script loop using curl runs fine that's great.
+> Note: This document is only relevant if there are issues, if your custom shell script loop using curl runs fine that's great.
 
 ## Most common issues
 
