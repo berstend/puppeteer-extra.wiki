@@ -27,6 +27,5 @@ This wiki aims to be a beginner friendly entry point in understanding why this c
 - Don't use your home internet too often or you will run into rate-limiting or bans
 - Don't use datacenter IPs or proxies, they can be detected as not being "residential"
 
-## How can bots be detected
-
+## How bot detection works
 (TODO: Add more content here)
