@@ -3,7 +3,7 @@
 ## Active Community
 We have a friendly chat community hosted on a discord server to discuss scraping and headless browser related topics and for members to help each other:
 
-> Invite link: https://discord.gg/vz7PeKk
+> Invite link: https://join-the-amazing.extra.community
 
 **✋ Please read the guidelines below before participating. ⬇️**
 
