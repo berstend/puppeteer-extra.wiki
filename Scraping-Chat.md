@@ -1,7 +1,7 @@
 [![Discord](https://img.shields.io/discord/737009125862408274)](https://github.com/berstend/puppeteer-extra/wiki/Scraping-Chat) 
 
 ## Active Community
-We have a friendly chat community hosted on a discord server to discuss scraping and headless browser related topics and for members to help each other:
+We have a friendly chat community hosted on a discord server to discuss scraping and browser automation related topics and for members to help each other:
 
 > Invite link: https://join-the-amazing.extra.community
 
