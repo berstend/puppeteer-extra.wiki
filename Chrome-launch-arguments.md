@@ -8,6 +8,10 @@ Chrome supports a variety of launch arguments/flags/switches, here are a few ref
 
 # Tips
 
+## Review
+
+* Navigate to `chrome://version` to see the effective launch arguments of the current Chrome browser
+
 ## Improving larger scale automation
 
 * `--no-zygote`: was a actually a solution to the zombie processes spawning in my puppeteer-cluster
