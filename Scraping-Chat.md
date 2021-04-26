@@ -29,6 +29,7 @@ We're trying to build a friendly and developer focussed community. As our commun
 - As with all text communications: Err on the side of being overly friendly, rather than mistaken as unfriendly
   - Toxic, aggressive or condescending behavior will not be tolerated and moderators will remove these users swiftly
 - Do your homework, don't ask questions that a simple google search would answer
+- Don't post the same question in multiple channels, find the most suitable one and post it once
 - English is the common denominator language we've chosen
 
 ## Private Channels
