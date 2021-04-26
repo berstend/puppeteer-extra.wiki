@@ -22,7 +22,7 @@ This wiki aims to be a beginner friendly entry point in understanding why this c
 - **Solution:** Use [puppeteer-extra-plugin-stealth](https://github.com/berstend/puppeteer-extra/tree/master/packages/puppeteer-extra-plugin-stealth)
 
 ### You're using non-sensical data
-- Don't try to emulate another browser engine or device type when using a desktop browser
+- Don't try to emulate another browser engine or device type (e.g. mobile) when using a desktop browser
 - Don't use data that doesn't make sense (e.g. macOS platform with a Nvidia RTX 3080 GPU)
 
 ### Your IP address is bad
