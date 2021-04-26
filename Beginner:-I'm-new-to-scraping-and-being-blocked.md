@@ -24,6 +24,7 @@ This wiki aims to be a beginner friendly entry point in understanding why this c
 ### You're using non-sensical data
 - Don't try to emulate another browser engine or device type (e.g. mobile) when using a desktop browser
 - Don't use data that doesn't make sense (e.g. macOS platform with a Nvidia RTX 3080 GPU)
+- Don't pretend to be the latest Chrome version (e.g. User-Agent) if you're not
 
 ### Your IP address is bad
 - Don't use free proxies from the internet, they are being detected as such easily
