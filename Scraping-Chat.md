@@ -16,7 +16,8 @@ We're trying to build a friendly and developer focussed community. As our commun
 - Search the [issue tracker](https://github.com/berstend/puppeteer-extra/issues?q=is%3Aissue) to see if your question has been answered already
 - Please be respectful and appreciate that others help you for free
 - Provide as much info as possible when asking your question
-  - _Don't ask "Is someone here who can help me" just post your complete question_
+  - _Don't ask "Is someone here who can help me" - just post your complete question_
+  - _Don't ask "Has anyone here ever done X" - just post what you've tried and what didn't work_
 - Make it easy for others to understand and reproduce your issue.
 - If someone suggests a solution follow up if it worked and thank the member
 - Don't delete your own public messages after others responded to them
