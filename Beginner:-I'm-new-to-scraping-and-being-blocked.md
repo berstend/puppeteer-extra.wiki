@@ -28,7 +28,7 @@ This wiki aims to be a beginner friendly entry point in understanding why this c
 ### Your IP address is bad
 - Don't use free proxies from the internet, they are being detected as such easily
 - Don't use Tor, all exit nodes are public and the network is meant for people in need
-- Don't use your home internet too often or you will run into rate-limiting or bans
+- Don't use your home internet too often or you might experience rate-limiting or bans
 - Don't use datacenter IPs or proxies, they can be detected as not being "residential"
 
 ## How bot detection works
