@@ -21,6 +21,10 @@ This wiki aims to be a beginner friendly entry point in understanding why this c
 - By default the usage of puppeteer (in both headless and headful mode) can be detected by a site
 - **Solution:** Use [puppeteer-extra-plugin-stealth](https://github.com/berstend/puppeteer-extra/tree/master/packages/puppeteer-extra-plugin-stealth)
 
+### You're using non-sensical data
+- Don't try to emulate another browser engine or device type when using a desktop browser
+- Don't use data that doesn't make sense (e.g. macOS platform with a Nvidia RTX 3080 GPU)
+
 ### Your IP address is bad
 - Don't use free proxies from the internet, they are being detected as such easily
 - Don't use Tor, all exit nodes are public and the network is meant for people in need
