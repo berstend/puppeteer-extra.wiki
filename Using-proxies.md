@@ -24,6 +24,6 @@ parent 1000 http IP PORT USER PASS
 proxy -p23001 -i127.0.0.1 -a
 ```
 
-Change `IP` with the IP address of the proxy server, e.g. resolved with `dig +short proxy.server.com` (the reason we do the lookup before writing the config file is to avoid [https://en.wikipedia.org/wiki/DNS_leak](DNS leaks)). `PORT` is the proxy server port, and `USER` and `PASS` are the username and password. Start 3proxy with `3proxy /path/to/config-file.cfg`, now you can start your Puppeteer browser with the launch flag `--proxy-server=localhost:23001`.
+Change `IP` with the IP address of the proxy server, e.g. resolved with `dig +short proxy.server.com` (the reason we do the lookup before writing the config file is to avoid [DNS leaks](https://en.wikipedia.org/wiki/DNS_leak)). `PORT` is the proxy server port, and `USER` and `PASS` are the username and password. Start 3proxy with `3proxy /path/to/config-file.cfg`, now you can start your Puppeteer browser with the launch flag `--proxy-server=localhost:23001`.
 
 To watch your logfile, check `tail -f /tmp/3proxy.log`. To change your proxy settings (e.g. change your IP by changing a session identifier in the username), edit the logfile, then send the `SIGUSR1` signal to the 3proxy PID in `/tmp/3proxy.pid`.
