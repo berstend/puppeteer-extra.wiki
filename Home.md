@@ -19,8 +19,8 @@ This wiki is open for general contribution, so if you've benefited from the comm
 * [Newbie Guide To Scraping With Puppeteer](https://github.com/berstend/puppeteer-extra/wiki/Newbie-Guide-To-Scraping-With-Puppeteer)
 * [Newbie Puppeteer Starter Kit](https://github.com/prescience-data/foundation)
 
-### Advanced
-* 🧠 [Dark Knowledge - Curated Anti-Detect Research Papers](https://github.com/prescience-data/dark-knowledge)
+### 🧠 Advanced
+* [Dark Knowledge - Curated Anti-Detect Research Papers](https://github.com/prescience-data/dark-knowledge)
 
 ### 🎉 Community [![Discord](https://img.shields.io/discord/737009125862408274)](https://github.com/berstend/puppeteer-extra/wiki/Scraping-Chat)
 * [Community Discord Server](https://github.com/berstend/puppeteer-extra/wiki/Scraping-Chat)
