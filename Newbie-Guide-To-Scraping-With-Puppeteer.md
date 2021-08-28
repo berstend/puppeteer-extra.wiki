@@ -245,8 +245,8 @@ const options = {
     // Parse the important information from each div.
     lessons.forEach((lesson) => {
       results.push({
-        title: lesson.querySelector("h3.page-title"),
-        description: lesson.querySelector("p.lead"),
+        title: lesson.querySelector("h3.page-title").innerText,
+        description: lesson.querySelector("p.lead").innerText,
       })
     })
 
