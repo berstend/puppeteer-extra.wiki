@@ -32,6 +32,7 @@ You can find some free proxies online, but the quality (latency and reliability)
 * http://dslroot.com/
 * https://fusionproxy.com/
 * https://www.ipproxy.info/
+* https://anyip.io/
 
 ##### Russian services (use the translate feature of your browser):
 * https://nosok.org/en
