@@ -20,9 +20,9 @@ const blockedResources = [
   'connect.facebook.net',
   'sp.analytics.yahoo.com',
 ]
-// puppeteer >= 14.4.1: page._client -> page._client()
+// Use existing CDP connection from Puppeteer (puppeteer >= 14.4.1: page._client -> page._client())
 const client = typeof page._client === 'function' ? page._client() : page._client
-await page._client.send('Network.setBlockedURLs', { urls: blockedResources });
+await client.send('Network.setBlockedURLs', { urls: blockedResources });
 ```
 
 Note: The above will use the underlying CDP (Chrome Devtools Protocol) directly, documentation for `Network.setBlockedURLs` [can be found here](https://chromedevtools.github.io/devtools-protocol/tot/Network/#method-setBlockedURLs).
