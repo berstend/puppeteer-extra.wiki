@@ -20,7 +20,8 @@ const blockedResources = [
   'connect.facebook.net',
   'sp.analytics.yahoo.com',
 ]
-
+// puppeteer >= 14.4.1: page._client -> page._client()
+const client = typeof page._client === 'function' ? page._client() : page._client
 await page._client.send('Network.setBlockedURLs', { urls: blockedResources });
 ```
 
