@@ -1,6 +1,6 @@
 # Playwright vs. Puppeteer
 
-> ⚡ Note: Installation instruction for the beta version of the upcoming `playwright-extra` [can be found here](https://github.com/berstend/puppeteer-extra/issues/454).
+> ⚡ Note: `playwright-extra` [is now available](https://github.com/berstend/puppeteer-extra/tree/master/packages/playwright-extra).
 
 ## Gist
 - [Playwright](https://github.com/microsoft/playwright/) and [Puppeteer](https://github.com/puppeteer/puppeteer/) are modern browser automation libraries to control real browsers with code
@@ -13,7 +13,7 @@ Switching them out later is relatively easy as their APIs are so similar, choose
  - **Choose Playwright**
    - If you need to use browsers other than Chrome/Chromium right now.
  - **Choose Puppeteer**
-   - If you rely on being able to use pre-made plugins like [`stealth`](https://github.com/berstend/puppeteer-extra/tree/master/packages/puppeteer-extra-plugin-stealth) right now.
+   - If you rely on being able to use more pre-made plugins like [`stealth`](https://github.com/berstend/puppeteer-extra/tree/master/packages/puppeteer-extra-plugin-stealth) right now.
 <br/><br/>
 
 ## 👨‍🏫 A little bit of history...
