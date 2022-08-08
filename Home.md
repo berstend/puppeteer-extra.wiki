@@ -30,3 +30,7 @@ This wiki is open for general contribution, so if you've benefited from the comm
 
 ### 💬 Contributing
 * [Formatting / TypeScript](https://github.com/berstend/puppeteer-extra/wiki/TypeScript-usage)
+
+### Plugin frameworks
+- [playwright-extra](https://github.com/berstend/puppeteer-extra/tree/master/packages/playwright-extra)
+- [puppeteer-extra](https://github.com/berstend/puppeteer-extra/tree/master/packages/puppeteer-extra)
