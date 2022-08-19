@@ -19,7 +19,6 @@ You can find some free proxies online, but the quality (latency and reliability)
 * https://www.geosurf.com/
 * https://packetstream.io/
 * https://netnut.io/
-* https://rsocks.net/
 * https://www.ninjasproxy.com/
 * https://stormproxies.com/
 * https://intoli.com/
