@@ -11,11 +11,12 @@ There will be more ready-made packages to use in the JavaScript ecosystem, such 
 
 - [`puppeteer-extra-plugin-stealth`](https://github.com/berstend/puppeteer-extra/tree/master/packages/puppeteer-extra-plugin-stealth`)
 - [`puppeteer-extra-plugin-timezone`](https://github.com/clouedoc/puppeteer-extra-plugin-timezone) 
-- [`ghost-cursor`](https://github.com/Xetera/ghost-cursor), which has the potential to save you a good deal of time.
+- [`ghost-cursor`](https://github.com/Xetera/ghost-cursor)
 
 ... and many others.
 
 Most of the time, there will be no equivalent in, i.e. Python.
+This leads to a significant increase in productivity simply by using JavaScript.
 
 ### Avoiding context switches
 
