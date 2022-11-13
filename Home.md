@@ -14,6 +14,7 @@ This wiki is open for general contribution, so if you've benefited from the comm
 * [Scraping Terminology](https://github.com/berstend/puppeteer-extra/wiki/Terminology)
 * [Chrome Launch Arguments](https://github.com/berstend/puppeteer-extra/wiki/Chrome-launch-arguments)
 * [Using proxies](https://github.com/berstend/puppeteer-extra/wiki/Using-proxies)
+* [What language should I use to build my bot?](https://github.com/berstend/puppeteer-extra/wiki/What-language-should-I-use-to-build-my-bot%3F)
 
 ### 👨‍🏫 Newbies
 * [Newbie Guide To Scraping With Puppeteer](https://github.com/berstend/puppeteer-extra/wiki/Newbie-Guide-To-Scraping-With-Puppeteer)
