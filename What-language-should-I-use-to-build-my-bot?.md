@@ -21,9 +21,9 @@ This leads to a significant increase in productivity simply by using JavaScript.
 ### Avoiding context switches
 
 Since you'll mostly encounter JS when scraping anyway, a JS framework naturally is helpful.
-This way you don't leave the "code" base, and nothing sucks more than having to constantly change the "context".
 
-By using JS in your day-to-day programming tasks, you will be better prepared for browser automation tasks or antibot-evasion tasks, which requires a moderate level of skills in the language.
+- you will have a unified codebase. Nothing sucks more than having to constantly change your thinking context.
+- You will be better prepared for browser automation tasks or antibot-evasion tasks, which requires a moderate level of skills in JavaScript. Python developers will have to flex their brain muscles a lot to complete these tasks.
 
 If browsers were scripted in with Python, Python would be favored.
 
