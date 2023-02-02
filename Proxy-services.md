@@ -14,7 +14,7 @@ You can find some free proxies online, but the quality (latency and reliability)
 
 ## A list of proxy services suitable for headless browser usage.
 
-* https://brightdata.com/ (formerly Luminati)
+* [https://brightdata.com/](https://get.brightdata.com/extra) (formerly Luminati)
 * https://oxylabs.io/
 * https://www.geosurf.com/
 * https://packetstream.io/
