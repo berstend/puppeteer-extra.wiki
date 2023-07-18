@@ -18,7 +18,7 @@ So let's give you some
 
 There will be more ready-made packages to use in the JavaScript ecosystem, such as:
 
-- [`puppeteer-extra-plugin-stealth`](https://github.com/berstend/puppeteer-extra/tree/master/packages/puppeteer-extra-plugin-stealth`)
+- [`puppeteer-extra-plugin-stealth`](https://github.com/berstend/puppeteer-extra/tree/master/packages/puppeteer-extra-plugin-stealth)
 - [`puppeteer-extra-plugin-timezone`](https://github.com/clouedoc/puppeteer-extra-plugin-timezone) 
 - [`ghost-cursor`](https://github.com/Xetera/ghost-cursor)
 
