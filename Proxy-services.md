@@ -29,9 +29,8 @@ You can find some free proxies online, but the quality (latency and reliability)
 * https://blazingseollc.com/
 * https://homeip.io/
 * http://dslroot.com/
-* https://fusionproxy.com/
-* https://www.ipproxy.info/
 * https://anyip.io/
+* [bitcoinproxy.co](https://bitcoinproxy.co/?ref=pup) (cheapest)
 
 ##### Russian services (use the translate feature of your browser):
 * https://nosok.org/en
@@ -40,6 +39,7 @@ You can find some free proxies online, but the quality (latency and reliability)
 * https://proxy6.net/en
 * https://proxyline.net/en
 * https://buy.fineproxy.org/
+* https://www.ipproxy.info/ (Chinese)
 
 ## DIY / Roll your own
 
