@@ -16,6 +16,7 @@ You can find some free proxies online, but the quality (latency and reliability)
 
 * [https://brightdata.com/](https://get.brightdata.com/extra) (formerly Luminati)
 * https://oxylabs.io/
+* https://www.thordata.com/
 * https://www.geosurf.com/
 * https://packetstream.io/
 * https://netnut.io/
